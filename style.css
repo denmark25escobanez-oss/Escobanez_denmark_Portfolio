@@ -1,0 +1,58 @@
+body{
+	background-image: url('background.jpg');
+	background-size:cover;
+	background-position:center;
+	background-repeat:no-repeat;	
+
+	font-family:'Arial',sans-serif
+	color:white;
+	line-height:1.6;
+	margin:20px;
+	text-align:center;
+}
+
+#profile-img{
+	width:150px;
+	border-radius:50%;
+	border:3px solid #007bff;
+	margin-botton:10px:
+}	
+
+table{
+	margin:20px auto;
+	width:60%;
+	border-collapse:collapse	
+}
+
+th ,td{
+	padding:10px;
+	border:1px solid #ddd;
+}
+
+ul{
+	list-style:none;
+	padding:0px;
+}
+
+.motto{
+	background-color:#00008b
+	color:white;
+	padding:20px;
+	margin-top:30px;
+	border-radius:8px;
+	
+}
+
+.motto p{
+	font-size:40px;
+	font-weight:bold:
+}
+a{
+	color:white:
+	margin:10px;
+	text-decoration:none;
+}
+a:hover{
+	text-decoration:underline;
+
+}
